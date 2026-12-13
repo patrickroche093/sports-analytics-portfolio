@@ -1,0 +1,5 @@
+assumption,min,max,largest move (pts)
+Strength window,0.3237,0.7334,70.7
+Shrinkage to league average,0.0528,0.0917,6.6
+Strength stays constant,0.0394,0.0684,4.2
+Home advantage,0.0248,0.0281,0.2

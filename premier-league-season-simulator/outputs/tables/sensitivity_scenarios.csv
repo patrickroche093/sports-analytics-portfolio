@@ -1,0 +1,11 @@
+assumption,setting,P(top 4),P(relegated),P(most likely finish)
+Baseline,"Full season, estimated home adv., no shrinkage",0.026,0.0,0.693
+Home advantage,Home advantage 10% smaller,0.0248,0.0,0.7042
+Home advantage,Home advantage 10% larger,0.0281,0.0,0.6813
+Home advantage,No home advantage,0.0255,0.0,0.679
+Strength window,Last 10 matches only,0.3237,0.0,0.321
+Strength window,Last 6 matches only,0.7334,0.0,0.0519
+Shrinkage to league average,25% shrink,0.0528,0.0,0.6072
+Shrinkage to league average,50% shrink,0.0917,0.0,0.4883
+Strength stays constant,Strength varies ±10% per season,0.0394,0.0,0.6306
+Strength stays constant,Strength varies ±20% per season,0.0684,0.0,0.5025
