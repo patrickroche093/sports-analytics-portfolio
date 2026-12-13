@@ -5,7 +5,9 @@ Four decision analyses across the NFL, MLB and the Premier League, each written 
 ## Individual
 
 Patrick Roche
+
 Graduate student in analytics at Fairfield University
+
 Email: patrickroche1@student.fairfield.edu
 
 ## Portfolio Description
