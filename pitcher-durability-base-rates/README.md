@@ -18,7 +18,7 @@ About 65% to 78% of comparable starters made 28 or more starts the next season, 
 ## Files in this folder
 
 - memo/decision_memo.pdf - the memo to the front office
-- analysis/case11_cohort_analysis.ipynb - my notebook. Every number in the memo comes from here
+- analysis/pitcher_cohort_analysis.ipynb - my notebook. Every number in the memo comes from here
 - data/raw/pitcher_comparable_seasons.xlsx - comparable starter seasons, unmodified
 - data/raw/subject_pitcher_history.xlsx - the subject pitcher's history, unmodified
 - requirements.txt - packages needed to run the notebook
@@ -26,7 +26,7 @@ About 65% to 78% of comparable starters made 28 or more starts the next season, 
 ## How to reproduce
 
 1. Install Python with the packages in requirements.txt.
-2. Keep the folders as they are, then open analysis/case11_cohort_analysis.ipynb and run all cells (a few seconds, no randomness).
+2. Keep the folders as they are, then open analysis/pitcher_cohort_analysis.ipynb and run all cells (a few seconds, no randomness).
 3. If it worked, Section 2-3 shows 65% (n = 556), 71% (n = 349) and 78% (n = 116), and the Checks section shows Cohort B check: n = 349, rate = 71%.
 
 ## Data
